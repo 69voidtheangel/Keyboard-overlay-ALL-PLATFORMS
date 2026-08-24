@@ -1,6 +1,6 @@
 # Wayland Keyboard Overlay
 
-make sure to download each zip accordingly.
+make sure to download each zip according to your os.
 
 # ALSO PLEASE DO NOT SEND CODE IN THE ISSUES! I WILL NOT BE USING IT FOR THE PROJECT AT ALL SO JUST WRITE IT DOWN PLEASE!
 
