@@ -193,7 +193,7 @@ For Linux versions, additional system packages may be required depending on the 
 Clone the repository:
 
 ```bash
-git clone <YOUR-REPOSITORY-URL>
+git clone https://github.com/69voidtheangel/Keyboard-overlay-ALL-PLATFORMS
 cd WaylandKeyboardOverlay
 ```
 
