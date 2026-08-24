@@ -1,0 +1,1 @@
+Hello! this is a w.i.p project for a keyboard overlay that shows your entire keyboard and it could have bugs on all platforms! so please.... if you find bugs send em in issues and dont send code re-writes as those could be malware so ima take action on all of those
