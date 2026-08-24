@@ -1,5 +1,7 @@
 # Wayland Keyboard Overlay
 
+make sure to download each zip accordingly.
+
 # ALSO PLEASE DO NOT SEND CODE IN THE ISSUES! I WILL NOT BE USING IT FOR THE PROJECT AT ALL SO JUST WRITE IT DOWN PLEASE!
 
 A customizable, real-time keyboard overlay designed for desktop use, gaming, streaming, tutorials, and OBS.
